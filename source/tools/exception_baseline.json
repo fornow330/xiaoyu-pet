@@ -1,0 +1,34 @@
+{
+  "summary": {
+    "files": 22,
+    "bare": 0,
+    "silent_pass": 256,
+    "parse_error": 0,
+    "total": 256
+  },
+  "files": {
+    "pet/chat_ui.py": 18,
+    "pet/desktop_ai.py": 1,
+    "pet/domain.py": 5,
+    "pet/extras.py": 2,
+    "pet/health_ui.py": 4,
+    "pet/local_llm.py": 7,
+    "pet/macros.py": 3,
+    "pet/main.py": 174,
+    "pet/ocr_bridge.py": 4,
+    "pet/presence.py": 3,
+    "pet/_archive/probes/probe_inspiration.py": 2,
+    "pet/_archive/probes/probe_voice_status.py": 1,
+    "pet/settings_ui.py": 4,
+    "pet/sprites.py": 4,
+    "pet/startup_profile.py": 4,
+    "pet/tutor_core.py": 3,
+    "pet/tutor_ui.py": 5,
+    "pet/ui_kit.py": 6,
+    "pet/update.py": 3,
+    "tools/build_release.py": 1,
+    "tools/cleanup_workspace.py": 1,
+    "tests/test_gui_smoke.py": 1
+  },
+  "note": "新增静默异常前先补日志；确有合理静默时再显式 --write-baseline"
+}

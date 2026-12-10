@@ -1,0 +1,23 @@
+{
+  "char_height": 480,
+  "canvas_w": 408,
+  "canvas_h": 517,
+  "char_box": {
+    "x": 109,
+    "y": 33,
+    "w": 189,
+    "h": 480
+  },
+  "peek_frac": 0.0,
+  "peek_ratio": 1.0,
+  "head_ratio": 0.34,
+  "head_w": 316,
+  "head_h": 163,
+  "frames": {
+    "eye_left": 195,
+    "eye_right": 199,
+    "eye_up": 208,
+    "eye_down": 213,
+    "blink_closed": 390
+  }
+}
