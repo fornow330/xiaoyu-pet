@@ -1,0 +1,33 @@
+name: Import GPL source
+
+on:
+  push:
+    paths-ignore:
+      - 'source/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download source archive
+        run: |
+          curl -L --fail --retry 3 -o /tmp/xiaoyu-source.zip "https://aka.doubaocdn.com/s/EUmG3yZCHu"
+          ls -lh /tmp/xiaoyu-source.zip
+      - name: Extract source archive
+        run: |
+          rm -rf source
+          mkdir -p source
+          unzip -q /tmp/xiaoyu-source.zip -d source
+      - name: Commit source
+        run: |
+          git config user.name "fornow330"
+          git config user.email "34372431+fornow330@users.noreply.github.com"
+          git add source
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "source: import XiaoyuPet v0.0.17 corresponding source"
+          git push
