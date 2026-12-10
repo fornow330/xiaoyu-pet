@@ -1,6 +1,6 @@
 # xiaoyu-pet
 
-小羽桌宠的版本清单，供客户端自动检查更新。
+小羽桌宠的版本清单与 GPL 对应源码。
 
 - 作者：fornow
 
@@ -10,4 +10,6 @@
 
 ## 对应源码
 
-完整对应源码包（`pet` 代码、tests、tools、licenses，不含模型权重）随发布包一并提供，也可通过本仓库 Release 或联系作者获取。
+完整对应源码在 [`source/`](source/)：`pet/` 程序代码、`tests/`、`tools/`、`licenses/`。
+
+模型权重（MNN-Pocket-0.3B、Vosk）体积较大，不放入源码仓库，随发布包分发；其许可证见 `source/pet/THIRD_PARTY_NOTICES.md` 与 `source/pet/licenses/`。
